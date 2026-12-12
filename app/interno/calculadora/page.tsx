@@ -5,7 +5,7 @@ import { Trash2 } from "lucide-react";
 import { useState } from "react";
 
 const TAX = 1.0825;
-const MARGEN_VENTA = 1.4;
+const MARGEN_VENTA = 1.3;
 
 const formatoMXN = (valor: number) =>
   valor.toLocaleString("es-MX", {
